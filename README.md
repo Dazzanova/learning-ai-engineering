@@ -1,5 +1,5 @@
-For learning AI engineering
+For learning AI engineering.
 
-currently learning fundamentals of API calls and usage
+currently learning fundamentals of API calls and usage.
 
-writing almost all code by hand
+almost all code here is written by hand
