@@ -1,0 +1,22 @@
+summarised by Chatgpt ->
+
+
+Temperature controls the randomness of an LLM's response by changing the probability of selecting different tokens.
+
+Low temperature (0.1): Produces more predictable, consistent, and focused responses. It generally favors high-probability tokens.
+
+High temperature (1.1): Produces more varied, creative, and less predictable responses. Less likely tokens get a greater chance of being selected.
+
+In my experiment:
+- At 0.1, the explanation was more structured and concise.
+- At 1.1, the explanation was more conversational and elaborate.
+
+Typical use cases:
+- 0.0–0.2: Data extraction and predictable outputs.
+- 0.3–0.5: Technical explanations.
+- 0.6–0.8: General conversations.
+- 0.9–1.2: Brainstorming and creative tasks.
+
+Important: Higher temperature does not mean higher intelligence or accuracy. It only increases output variability.
+
+Key takeaway: Low temperature means consistency; high temperature means greater variation and creativity.
